@@ -24,3 +24,4 @@ import math
 rayon = float(input("Quel est le rayon de votre cercle? "))
 area_of_circle = math.pi * rayon ** 2
 print(area_of_circle)
+print(anything)
