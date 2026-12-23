@@ -1,7 +1,8 @@
 age = 22
 height = 185,5
 affine = 1 + 1j
-base = int(input("Entrer la base "))
-hauteur = int(input("Entrer la hauteur "))
-aire = base * hauteur / 2
-print(f"L'aire du triangle est {aire}")
+a = int(input("Entrez le côté a : "))
+b = int(input("Entrez le côté b : "))
+c = int(input("Entrez le côté c : "))
+perimetre = a + b + c 
+print(f"Le périmètre du triangles est {perimetre}")
