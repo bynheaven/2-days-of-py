@@ -1,3 +1,5 @@
-lst = [10, 20, 30, 40, 50, 60]
-first_element = lst[5]
-print(first_element)
+mixed_data_types = [22, 'Bryan', 180, 'single', 'Valenton' ]
+it_companies = ['Facebook', 'Google', 'Microsoft', 'Apple', 'IBM','Oracle', 'Amazon']
+it_companies[4] = 'Nvidia'
+print(it_companies)
+# Tu es au numero 11 utilise append(item)
