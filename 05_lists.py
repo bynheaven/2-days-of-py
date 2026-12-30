@@ -1,4 +1,6 @@
-mixed_data_types = [22, 'Bryan', 180, 'single', 'Valenton' ]
-it_companies = ['Facebook', 'Google', 'Microsoft', 'Apple', 'IBM','Oracle', 'Amazon']
-del it_companies[0:7]
-print(it_companies)
+front_end = ['HTML', 'CSS', 'JS', 'React', 'Redux']
+back_end = ['Node','Express', 'MongoDB']
+both_list = front_end + back_end
+both_list.insert(5, 'SQL')
+full_stack = both_list.copy()
+print(full_stack)
